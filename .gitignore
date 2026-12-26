@@ -1,4 +1,6 @@
 build
+build-win
+dist
 *.o
 qutanium
 *.build
